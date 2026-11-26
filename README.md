@@ -1,57 +1,79 @@
-🎓 **Estudante do 3º ano do Técnico em Informática — IFSP**
+<h1 data-importer="text" align="center">Túlio Canavesi Morato</h1>
 
-💻 Tenho interesse em **desenvolvimento de software** e gosto de explorar diferentes áreas da tecnologia, criando projetos para transformar o que estudo em prática.
+###
 
----
+<h6 data-importer="text" align="center">Técnico em Informática</h6>
 
-## 🛠️ Tecnologias
+###
 
-Linguagens
+<h3 data-importer="text" align="left">👩‍💻  Estudante do Técnico em Informática no IFSP - Campus Capivari</h3>
 
-<div> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="38"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="38"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="38"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="38"/> </div>
+###
 
-Desenvolvimento Web
+<p data-importer="text" align="left">Olá! Sou estudante do Instituto Federal de São Paulo Campus Capivari,  no 3° ano do curso Técnico em Informática. Estudo desenvolvimento de softwares e me interesso pelo desenvolvimento Android, além do aprimoramento constante em técnicas de eletrônica e o desenvolvimento embarcado.<br>Neste perfil estão compartilhados meus projetos e minha evolução ao decorrer dos meus estudos!</p>
 
-<div> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="38"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="38"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="38"/> </div>
+###
 
-Mobile
+<h3 data-importer="text" align="left">📱  Desenvolvimento Web e Mobile</h3>
 
-<div> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="38"/> 
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jetpackcompose/jetpackcompose-original.svg" width="40" height="40" alt="Jetpack Compose"/></div>
+###
 
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40" alt="kotlin logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" height="40" alt="jetpackcompose logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
+</div>
 
-Banco de Dados
+###
 
-<div> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="38"/> </div>
+<h3 data-importer="text" align="left">⚡ Desenvolvimento eletônica</h3>
 
-Sistemas Embarcados
+###
 
-<div> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="38"/> </div>
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="40" alt="arduino logo"  />
+</div>
 
-Ferramentas
+###
 
-<div> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="38"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="38"/> </div>
+<h3 data-importer="text" align="left">🔥 Meus Status:</h3>
 
----
+###
 
-## 🚀 Projetos
+<div data-importer="stats" align="center">
+  <img src="https://streak-stats.demolab.com?user=tcmorato&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+</div>
 
-Alguns dos projetos que desenvolvo durante minha formação:
+###
 
-* 📱 **Aplicações Android** — Desenvolvimento mobile utilizando Kotlin e Jetpack Compose.
-* 🌐 **Aplicações Web** — Projetos utilizando Python, Django, HTML, CSS e bancos de dados.
-* 💡 **Sistemas Embarcados** — Projetos envolvendo programação e eletrônica com Arduino e ESP32.
-* 💻 **Projetos em C/C++** — Prática de lógica de programação, estruturas de dados e desenvolvimento de aplicações.
+<h3 data-importer="text" align="left">⚒️ Ferramentas</h3>
 
-> Meu GitHub é principalmente um espaço para documentar meu aprendizado e meus projetos.
+###
 
----
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo"  />
+</div>
 
-## 📚 Atualmente estudando
-
-* C++
-* Desenvolvimento de aplicações Android
-* Sistemas embarcados
-* Estruturas de dados e programação
-* Boas práticas de desenvolvimento
-  
+###
