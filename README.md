@@ -58,11 +58,10 @@ Neste perfil estão compartilhados meus projetos e minha evolução ao decorrer 
 
 <h3 align="left">🔥 Meus Status:</h3>
 
-###
-
 <div align="center">
-  <img src="./profile/stats.svg" height="180" alt="GitHub Stats" />
-  <img src="./profile/top-langs.svg" height="180" alt="Most Used Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=tcmorato&show_icons=true&theme=monokai&hide_border=false" height="180" alt="GitHub Stats" />
+
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tcmorato&layout=compact&card_width=320&langs_count=5&theme=monokai&hide_border=false" height="180" alt="Most Used Languages" />
 </div>
 
 ###
